@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title></title>
+<style>
+    nav{
+        background-color:#ddcfc1;
+        padding:10px;
+        margin:2px;
+        border-radius:20px;
+    }
+    header{
+        background-color:#ddcfc1;
+        padding:80px;
+        border-radius:20px;
+        margin:3px;
+    }
+    .logo{
+        border-radius:10px;
+        width:120px;
+        height:120px;
+        object-fit:cover;
+    }
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: #c5a77e;
+color: #32150f;
+padding: 22px;
+}
+.website {
+max-width: 1200px;
+margin: auto;
+background: #fffdf6;
+border-radius: 25px;
+overflow: hidden;
+min-height: 100vh;
+}
+.offer {
+background: #32150f;
+color: #f8d54a;
+text-align: center;
+padding: 8px;
+font-size: 12px;
+font-weight: bold;
+}
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 20px;
+padding: 22px 5%;
+}
+.logo {
+font-size: 21px;
+font-weight: 800;
+white-space: nowrap;
+}
+nav {
+display: flex;
+gap: 25px;
+align-items: center;
+}
+nav a {
+color: #32150f;
+text-decoration: none;
+font-size: 14px;
+font-weight: bold;
+}
+nav a:hover {
+color: #d69d00;
+}
+.search {
+border: 1px solid #e8dfd0;
+border-radius: 25px;
+padding: 10px 14px;
+width: 150px;
+background: #fffdf6;
+}
+main {
+padding: 0 5% 55px;
+}
+.hero h1 {
+font-size: clamp(42px, 7vw, 78px);
+line-height: 1.05;
+margin: 12px 0 25px;
+letter-spacing: -3px;
+}
+.hero-content {
+display: grid;
+grid-template-columns: 0.8fr 1.2fr;
+align-items: center;
+gap: 35px;
+}
+.hero-text h2 {
+font-size: clamp(25px, 3vw, 38px);
+line-height: 1.2;
+margin-bottom: 20px;
+}
+.yellow-btn {
+display: inline-block;
+background: #f5c928;
+color: #32150f;
+text-decoration: none;
+padding: 13px 25px;
+border-radius: 30px;
+font-weight: bold;
+font-size: 14px;
+}
+.hero-image {
+width: 100%;
+height: 330px;
+object-fit: cover;
+border-radius: 25px;
+}
+.info-panel {
+margin: 45px auto 55px;
+max-width: 900px;
+background: #f5eae0;
+border-radius: 25px;
+padding: 30px;
+display: grid;
+grid-template-columns: 1fr 1.2fr;
+gap: 25px;
+align-items: center;
+}
+.info-panel h2 {
+font-size: 24px;
+margin-bottom: 15px;
+}
+.info-panel p {
+font-size: 14px;
+line-height: 1.6;
+}
+.rating {
+border-left: 1px solid #ddcfc1;
+padding-left: 25px;
+}
+.rating strong {
+font-size: 28px;
+}
+.stars {
+color: #e3a500;
+letter-spacing: 2px;
+}
+.categories {
+display: flex;
+flex-wrap: wrap;
+gap: 9px;
+margin-top: 18px;
+}
+.categories span {
+background: #fffdf8;
+border-radius: 25px;
+padding: 9px 14px;
+font-size: 12px;
+font-weight: bold;
+}
+.products-heading {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 15px;
+margin-bottom: 22px;
+}
+.products-heading h2 {
+font-size: 27px;
+}
+.filters {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+}
+.filters span {
+background: #f5eae0;
+padding: 9px 13px;
+border-radius: 20px;
+font-size: 12px;
+}
+.product-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 22px;
+}
+.product-card {
+background: #f8f0e9;
+border-radius: 15px;
+padding: 10px;
+overflow: hidden;
+}
+.product-card img {
+width: 100%;
+height: 210px;
+object-fit: cover;
+border-radius: 11px;
+display: block;
+}
+.product-card h3 {
+font-size: 15px;
+margin: 13px 5px 7px;
+}
+.reviews {
+font-size: 11px;
+color: #65534a;
+margin: 0 5px 12px;
+}
+.order {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 8px;
+background: #fffdf8;
+padding: 11px;
+border-radius: 25px;
+font-size: 11px;
+}
+.order a {
+color: #32150f;
+text-decoration: none;
+font-weight: bold;
+}
+footer {
+text-align: center;
+padding: 25px;
+background: #32150f;
+color: white;
+font-size: 13px;
+#orders table{
+    width:100px;
+    border-collapse: : collapse;
+    margin-top: 15px;
+}
+#orders th, #orders td{
+    border: 1px solid white;
+    padding: 8px 12px;
+    text-align: left;
+}
+#orders th {
+    background-color: #d2691e;
+    color:white;
+}
+#orders input{
+    width:100px;
+    padding: 6px;
+    border-radius: 4px;
+    border: none;
+    box-sizing: border-box;
+}
+
+}
+@media (max-width: 850px) {
+header {
+flex-wrap: wrap;
+}
+nav {
+order: 3;
+width: 100%;
+justify-content: center;
+flex-wrap: wrap;
+}
+.product-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (max-width: 600px) {
+body {
+padding: 8px;
+}
+header {
+padding: 18px 5%;
+}
+
+nav {
+gap: 13px;
+}
+nav a {
+font-size: 12px;
+}
+.search {
+width: 115px;
+}
+main {
+padding-bottom: 30px;
+}
+.hero h1 {
+letter-spacing: -1.5px;
+}
+.hero-content,
+.info-panel {
+grid-template-columns: 1fr;
+}
+.hero-image {
+height: 240px;
+}
+.info-panel {
+padding: 22px;
+margin: 30px auto 40px;
+}
+.rating {
+border-left: none;
+border-top: 1px solid #ddcfc1;
+padding: 20px 0 0;
+}
+.products-heading {
+align-items: flex-start;
+flex-direction: column;
+
+
+</style>
+</head>
+<body>
+<div class="website">
+
+<header>
+<h1>NAMUYIMBA ANGEL APOPHIA</h1>
+<div ><img src="IMG-20261117-WA0009.jpg" class="logo" height="100"/></div></header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#products">Pages</a>
+<a href="#products">Our Menu</a>
+<a href="#contact">Contact</a>
+</nav>
+<br>
+<main id="home">
+<section class="hero">
+
+    
+<h1>CRUMBS AND CREAM</h1>
+<div class="hero-content">
+<div class="hero-text">
+<h2>Premium bakery products made out of love and passion.</h2>
+<a class="yellow-btn" href="#products">• View Items</a>
+</div>
+<img class="hero-image"
+src="IMG-20261118-WA0014.jpg"
+alt="WA0014">
+</div>
+</section>
+<section class="info-panel" id="about">
+<div>
+<h2>With enough butter, anything is good.</h2>
+<p>Our master plan is simple: bake fresh, use quality ingredients
+and make every day a little sweeter.</p>
+</div>
+<div class="rating">
+<strong>4.38</strong>
+<span class="stars">*****</span>
+<p>Based on customer reviews.</p>
+<div class="categories">
+<span>Bread · 8</span>
+<span>Cookies · 20</span>
+<span>Cup cakes · 8</span>
+<span>Cakes · 3</span>
+<span>Muffins · 15</span>
+<span>Buns · 15</span>
+<span>Pies · 10</span>
+<span>Biscuits · 3</span>
+</div>
+</div>
+</section>
+<section id="products">
+<div class="products-heading">
+<h2>List of our products</h2>
+<div class="filters">
+<span>New products</span>
+<span>Best sellers</span>
+<span>Fresh bake</span>
+</div>
+</div>
+<div class="product-grid">
+<article class="product-card">
+<img src="IMG-20261117-WA0007.jpg" alt="WA0007">
+<h3>cookies</h3>
+
+<div class="order"><a href="#contact">Order now</a><b>shs.30,000.</b></div>
+</article>
+<article class="product-card">
+<img src="IMG-20261117-WA0009.jpg" alt="WA0009">
+<h3>Buns</h3>
+<div class="order"><a href="#contact">Order now</a><b>shs.25,000 </b></div>
+</article>
+<article class="product-card">
+<img src="IMG-20261117-WA0010(1).jpg" alt="WA0010">
+<h3>Cakes</h3>
+
+<div class="order"><a href="#contact">Order now</a><b>shs.40,000</b></div>
+</article>
+<article class="product-card">
+<img src="IMG-20261117-WA0011.jpg" alt="WA0011">
+<h3>Parate chocolates</h3>
+<div class="order"><a href="#contact">Order now</a><b>shs.25,000</b></div>
+</article>
+<article class="product-card">
+<img src="Almond pies.jpg" alt="Almond pies.jpg">
+<h3>Almond Pies</h3>
+
+<div class="order"><a href="#contact">Order now</a>shs.20,000</b></div>
+</article>
+<article class="product-card">
+<img src="IMG-20261117-WA0013.jpg" alt="WA0013">
+<h3>Cup Cakes</h3>
+
+<div class="order"><a href="#contact">Order now</a><b>shs.20,000</b></div>
+</article>
+<article class="product-card">
+<img src="bread.jpg" alt="bread.jpg">
+<h3>Bread</h3>
+
+<div class="order"><a href="#contact">Order now</a><br>shs.25,000</b></div>
+</article>
+<article class="product-card">
+<img src="muffins.jpg" muffins.jpg">
+<h3>Muffins</h3>
+
+<div class="order"><a href="#contact">Order now</a><b>shs.15,000</b></div>
+</article>
+</div>
+</section>
+</main>
+<footer id="contact">
+<p>Crumbs and Cream. Freshly baked with passion each day</p>
+<p>Email: hello@crumbs.com | Phone: +256 704267938</p><br>
+
+<br>
+<section id="orders">
+    <h4>customer Orders.</h4>
+    <table>
+        <thead>
+            <tr>
+                <th>No.</th>
+                <th>Customer Name</th>
+                <th>Residence</th>
+                <th>Phone Number</th>
+                <th>Order</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><input type="text" placeholder="........"</td>
+                    <td><input type ="text" placeholder="........."</td>
+                    <td><input type="tel" placeholder="......."</td>
+                    <td><input type="text" placeholder="......."</td/>
+                    </tr>
+                </tbody>
+        </table>
+    </section>
+    <br>
+    <button>Send</button>
+<br>
+<br>
+<h5 style=font-size:x-large;">BAIT/26D/U/AO364</h5>
+
+</footer>
+</div>
+<script>
+</body>
+</html>
